@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Notices - Maharaja Nipendra Narayan High School</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Latest notices and announcements from Maharaja Nipendra Narayan High School." />
+    <meta name="author" content="MNNHS Administration" />
+    <meta name="keywords" content="MNNHS, notices, announcements, school news" />
+    <link href="UserMasterPages/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="UserMasterPages/css/Mycss.css" rel="stylesheet" />
+    <link href="UserMasterPages/css/accessibility.css" rel="stylesheet" /> 
+    <link href="UserMasterPages/css/enhanced-features.css" rel="stylesheet" /> 
+    <style>
+        body { padding-top: 0; }
+        .notice-list { margin-top: 20px; }
+        .notice-item { 
+            background-color: #f9f9f9; 
+            padding: 20px; 
+            margin-bottom: 20px; 
+            border-radius: 8px; 
+            border-left: 5px solid #8929F7; 
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .notice-item h3 { 
+            margin-top: 0; 
+            color: #333; 
+            font-size: 1.5em;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        .notice-item p { font-size: 1.1em; line-height: 1.6; margin-bottom: 10px; }
+        .notice-item a { color: #337ab7; text-decoration: underline; }
+        .dark-mode .notice-item { 
+            background-color: #2d2d2d; 
+            border-left-color: #a064f7; 
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        .dark-mode .notice-item h3 { color: #eee; border-bottom-color: #444; }
+        .dark-mode .notice-item p { color: #ccc; }
+        .dark-mode .notice-item a { color: #66b3ff; }
+        .notice-title { font-size: 2em; text-align: center; margin-bottom: 30px; }
+    </style>
+   <link rel="icon" href="images/logo2.png" sizes="any" type="image/png">
+</head>
+
+<body>
+     <!-- Top Branding Bar -->
+     <div class="top-branding-bar">
+        <div class="container">
+            <a href="Homepage2.html" class="branding-link">
+                <img src="images/Logo.png" alt="MNNHS Logo" class="school-logo"> </a>
+                <span class="school-name">School Notices</span>
+            </a>
+        </div>
+    </div>
+    <script>
+        (function() {
+            try {
+                const savedMode = localStorage.getItem('darkMode');
+                if (savedMode === 'true') {
+                    document.documentElement.classList.add('dark-mode');
+                } else {
+                    document.documentElement.classList.remove('dark-mode');
+                }
+            } catch (e) {
+                console.error('Error applying early dark mode setting:', e);
+            }
+        })();
+    </script>
+    <!-- Chatbot -->
+    <div class="chatbot-trigger">
+        <button aria-label="Open Chat Assistant">💬</button>
+    </div>
+    
+    <div class="chatbot-container">
+        <div class="chatbot-header">
+            <h3>School Assistant</h3>
+            <button class="chatbot-close" aria-label="Close Chat">&times;</button>
+        </div>
+        <div class="chatbot-messages"></div>
+        <div class="chatbot-input">
+            <input type="text" placeholder="Ask me anything...">
+            <button aria-label="Send Message">➤</button>
+        </div>
+    </div>
+    <!-- header menu section -->
+    <div class="container">
+        <nav class="navbar navbar-expand-lg main-navbar" role="navigation">
+            <div class="container-fluid"> 
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a class="navbar-brand" href="Homepage2.html">MNNHS</a> 
+                </div>
+                
+                <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                    <ul class="level1 nav navbar-nav StaticMenuStyleMainMenu">
+                        <!-- FOR MNNHS STUDENTS Section -->
+                        <li class="dropdown">
+                            <a class="popout level1 StaticMenuItemStyleMainMenu dropdown-toggle mnnhs-link" href="#" data-toggle="dropdown">MNNHS PORTAL</a>
+                            <ul class="level2 dropdown-menu">
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="Homepage2.html">School Home</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="Notice.html">School Notices</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="academic-structure.html">Academic Structure</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="exam-schedule.html">Exam Schedule</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="book-list.html">Book List 2025-26</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="student-portal.html">Student Portal</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Fun Learning Games -->
+                        <li class="dropdown">
+                            <a class="popout level1 StaticMenuItemStyleMainMenu dropdown-toggle games-hub-link" href="#" data-toggle="dropdown">FUN & GAMES 🎮</a>
+                            <ul class="level2 dropdown-menu">
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="fun-learning-games.html">All Games</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="fun-learning-games.html#brain-games">Brain Games</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="fun-learning-games.html#puzzle-games">Puzzle Games</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="fun-learning-games.html#educational-games">Educational Games</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Study Resources -->
+                        <li class="dropdown">
+                            <a class="popout level1 StaticMenuItemStyleMainMenu dropdown-toggle study-hub-link" href="#" data-toggle="dropdown">STUDY HUB</a>
+                            <ul class="level2 dropdown-menu">
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="free-resources.html">Free Study Resources</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="https://ndl.iitkgp.ac.in/" target="_blank">National Digital Library</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="https://swayam.gov.in/" target="_blank">SWAYAM Courses</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="https://diksha.gov.in/" target="_blank">DIKSHA Portal</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Competitive Exams -->
+                        <li class="dropdown">
+                            <a class="popout level1 StaticMenuItemStyleMainMenu dropdown-toggle all-students-link" href="#" data-toggle="dropdown">COMPETITIVE EXAMS</a>
+                            <ul class="level2 dropdown-menu">
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="free-resources.html#jee-section">JEE Resources</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="free-resources.html#neet-section">NEET Resources</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="https://jeemain.nta.nic.in/" target="_blank">JEE Main Portal</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="https://neet.nta.nic.in/" target="_blank">NEET Portal</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Quick Links -->
+                        <li class="dropdown">
+                            <a class="popout level1 StaticMenuItemStyleMainMenu dropdown-toggle quick-links-link" href="#" data-toggle="dropdown">QUICK LINKS</a>
+                            <ul class="level2 dropdown-menu">
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="Gallery.html">Gallery</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="contact-us.html">Contact Us</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="about.html">About School</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="virtual-tour.html">Virtual Tour</a></li>
+                                <li><a class="level2 StaticMenuItemStyleMainMenu" href="sitemap.html">Sitemap</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Login Section -->
+                        <li>
+                            <a class="popout level1 StaticMenuItemStyleMainMenu dropdown-toggle all-students-link" href="login.html">LOGIN SECTION</a> 
+                        </li>
+
+                        <!-- Dark mode toggle -->
+                        <li><button id="dark-mode-toggle" type="button" aria-label="Toggle Dark Mode" class="btn btn-outline-light ms-2">🌙</button></li> 
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+        <!-- Page Specific Content -->
+        <div class="row">
+            <div class="box">
+                <div class="col-lg-12">
+                    <div class="content" style="padding: 20px;">
+                        <h1 class="notice-title">School Notices</h1>
+                        <hr>
+                        <div class="notice-list">
+                            <div class="notice-item">
+                                <h3>Admission Notice (Session 2025-26)</h3>
+                                <p>Admissions are now open for Classes I to IX for the academic session 2025-26. Provisional Admission for Class XI is also open. Please contact the school office for further details and application forms.</p>
+                                <p>Special early bird discounts apply for admissions confirmed before March 31, 2025.</p>
+                            </div>
+                            <div class="notice-item">
+                                <h3>Annual Sports Day - Rescheduled</h3>
+                                <p>The Annual Sports Day, originally scheduled for December 10, 2024, has been postponed due to unforeseen circumstances. The new date will be announced shortly. We apologize for any inconvenience caused.</p>
+                            </div>
+                             <div class="notice-item">
+                                <h3>Parent-Teacher Meeting</h3>
+                                <p>The upcoming Parent-Teacher Meeting for all classes (I-XII) is scheduled for Saturday, November 25, 2024, from 10:00 AM to 1:00 PM. We kindly request all parents/guardians to attend this important meeting to discuss their child's progress.</p>
+                            </div>
+                            <div class="notice-item">
+                                <h3>Science Exhibition Winners</h3>
+                                <p>Congratulations to our students who secured first prize in the recent State Level Science Exhibition! We are proud of their hard work and innovation. Visit the school lobby to view their award-winning project.</p>
+                            </div>
+                            <!-- Add more notices here as needed -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> 
+
+    <!-- Accessibility Floating Button & Panel -->
+    <div class="accessibility-floating-btn" id="accessibilityBtn">
+        <button aria-label="Accessibility Options">♿</button>
+    </div>
+    <div id="accessibilityPanel" class="accessibility-panel">
+        <button id="closeAccessibilityPanel" class="close-button">&times;</button>
+        <h3>Accessibility Options</h3>
+        <div class="accessibility-panel-content">
+            <!-- Text Size -->
+            <div class="accessibility-option text-size">
+                <h4>Text Size</h4>
+                <div class="slider-container">
+                    <div class="slider-wrapper">
+                        <input type="range" id="fontSizeSlider" min="70" max="150" step="5" value="100">
+                        <span class="slider-value" id="fontSizeValue">100%</span>
+                    </div>
+                    <button class="reset-button" id="resetFontSize">Reset</button>
+                </div>
+            </div>
+            
+            <!-- Contrast Mode -->
+            <div class="accessibility-option contrast">
+                <h4>Contrast Mode <span class="info-icon" data-tooltip="High contrast mode makes text more visible with dark background and bright text">ⓘ</span></h4>
+                <div class="toggle-container">
+                    <label for="highContrastToggle">High Contrast</label>
+                    <div style="width: 60px;">
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="highContrastToggle">
+                            <span class="toggle-slider"></span>
+                        </label>
+                                                    </div>
+                                                </div>
+                                            </div>
+            
+            <!-- Reading Guide -->
+            <div class="accessibility-option reading">
+                <h4>Reading Guide <span class="info-icon" data-tooltip="Reading guide helps track text with a colored bar that follows your cursor">ⓘ</span></h4>
+                <div class="toggle-container">
+                    <label for="readingGuideToggle">Enable Reading Guide</label>
+                    <div style="width: 60px;">
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="readingGuideToggle">
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+                </div>
+                <div class="color-picker-container" style="margin-top: 10px;">
+                    <div class="color-picker-label">Guide Color:</div>
+                    <div class="color-picker-wrapper">
+                        <input type="color" id="readingGuideColor" class="color-picker" value="#FFFF96">
+                        <span class="color-value" id="readingGuideColorValue">#FFFF96</span>
+                    </div>
+                </div>
+                <div class="slider-container">
+                    <label for="readingGuideHeightSlider">Guide Height: <span id="readingGuideHeightValue">14px</span></label>
+                    <div class="slider-wrapper">
+                        <input type="range" id="readingGuideHeightSlider" min="6" max="30" step="1" value="14">
+                                        </div>
+                                    </div>
+            </div>
+            
+            <!-- Focus Highlight -->
+            <div class="accessibility-option focus">
+                <h4>Focus Highlight <span class="info-icon" data-tooltip="Highlights focused elements when navigating with keyboard Tab key">ⓘ</span></h4>
+                <div class="toggle-container">
+                    <label for="focusHighlightToggle">Highlight Focused Elements</label>
+                    <div style="width: 60px;">
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="focusHighlightToggle">
+                            <span class="toggle-slider"></span>
+                        </label>
+                                </div>
+                            </div>
+                        </div>
+            
+            <!-- Links Underline -->
+            <div class="accessibility-option links">
+                <h4>Links Underline <span class="info-icon" data-tooltip="Makes all links underlined and colored for better visibility">ⓘ</span></h4>
+                <div class="toggle-container">
+                    <label for="linksUnderlineToggle">Underline All Links</label>
+                    <div style="width: 60px;">
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="linksUnderlineToggle">
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Text Spacing -->
+            <div class="accessibility-option spacing">
+                <h4>Text Spacing <span class="info-icon" data-tooltip="Increases space between words for easier reading">ⓘ</span></h4>
+                <div class="slider-container">
+                    <div class="slider-wrapper">
+                        <input type="range" id="wordSpacingSlider" min="0" max="2" step="0.1" value="0">
+                        <span class="slider-value" id="wordSpacingValue">0</span>
+                    </div>
+                    <button class="reset-button" id="resetWordSpacing">Reset</button>
+                    </div>
+                </div>
+
+            <!-- Dyslexia-Friendly Font -->
+            <div class="accessibility-option dyslexia">
+                <h4>Dyslexia-Friendly Font <span class="info-icon" data-tooltip="Special font designed to help people with dyslexia read more easily">ⓘ</span></h4>
+                <div class="toggle-container">
+                    <label for="dyslexiaFontToggle">Enable Dyslexia Font</label>
+                    <div style="width: 60px;">
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="dyslexiaFontToggle">
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Letter Spacing -->
+            <div class="accessibility-option letter-spacing">
+                <h4>Letter Spacing <span class="info-icon" data-tooltip="Adds space between letters for improved readability">ⓘ</span></h4>
+                <div class="slider-container">
+                    <div class="slider-wrapper">
+                        <input type="range" id="letterSpacingSlider" min="0" max="5" step="0.5" value="0">
+                        <span class="slider-value" id="letterSpacingValue">0</span>
+                    </div>
+                    <button class="reset-button" id="resetLetterSpacing">Reset</button>
+                </div>
+            </div>
+            
+            <!-- Line Height -->
+            <div class="accessibility-option line-height">
+                <h4>Line Height <span class="info-icon" data-tooltip="Increases space between lines of text for better readability">ⓘ</span></h4>
+                <div class="slider-container">
+                    <div class="slider-wrapper">
+                        <input type="range" id="lineHeightSlider" min="1" max="2.5" step="0.1" value="1.5">
+                        <span class="slider-value" id="lineHeightValue">1.5</span>
+                    </div>
+                    <button class="reset-button" id="resetLineHeight">Reset</button>
+                </div>
+            </div>
+            
+            <!-- Custom Cursor -->
+            <div class="accessibility-option cursor">
+                <h4>Custom Cursor <span class="info-icon" data-tooltip="Makes your mouse cursor larger for easier tracking">ⓘ</span></h4>
+                <div class="toggle-container">
+                    <label for="largeCursorToggle">Large Cursor</label>
+                    <div style="width: 60px;">
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="largeCursorToggle">
+                            <span class="toggle-slider"></span>
+                        </label>
+            </div>
+        </div>
+    </div>
+
+            <!-- Screen Reader -->
+            <div class="accessibility-option">
+                <h4>Screen Reader</h4>
+                <p>Screen reader compatibility is enabled by default.</p>
+                <p><small>Use your preferred screen reader software.</small></p>
+            </div>
+             <!-- Reset Button -->
+             <div class="accessibility-option">
+                 <button id="resetAllSettings" class="reset-button" style="width: 100%; margin-top: 15px;">Reset All Settings</button>
+             </div>
+        </div><!-- Close accessibility-panel-content -->
+    </div><!-- Close accessibilityPanel -->
+    <div id="readingGuide"></div> 
+
+
+    <footer class="site-footer">
+        <div class="container-fluid">
+            <!-- Main Footer Columns -->
+            <div class="row">
+                <!-- Awards Section -->
+                <div class="col-lg-2 col-md-4 col-sm-6 footer-section">
+                    <h4>Awards & Recognition</h4>
+                    <div class="awards-badges text-based-awards">
+                        <span>🏆 Best School Award 2023</span>
+                        <span>🏅 Top Academic Performance</span>
+                        <span>🌟 Excellence in Arts</span>
+                        <span>✨ Community Service Award</span>
+                    </div>
+                </div>
+
+                <!-- Quick Facts -->
+                <div class="col-lg-2 col-md-4 col-sm-6 footer-section">
+                    <h4>Quick Facts</h4>
+                    <ul class="footer-links">
+                       <li>Established: 1884</li>
+                       <li>Affiliation: WBBSE & WBCHSE</li>
+                       <li>Students: 1500+</li>
+                       <li>Faculty: 50+</li>
+                    </ul>
+                </div>
+                <!-- Contact Information -->
+                <div class="col-lg-2 col-md-4 col-sm-6 footer-section"> 
+                    <h4>Contact Us</h4>
+                    <address>
+                        Maharaja Nipendra Narayan Road,<br>
+                        Coochbehar, West Bengal, 736101<br>
+                        <i class="fas fa-phone"></i> <a href="tel:+91XXXXXXXXXX">+91-XXXXXXXXXX</a><br>
+                        <i class="fas fa-envelope"></i> <a href="mailto:info@mnnhs.example.com">info@mnnhs.example.com</a>
+                    </address>
+                </div>
+                <!-- Site Navigation -->
+                <div class="col-lg-2 col-md-6 col-sm-6 footer-section"> 
+                    <h4>Site Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="Homepage2.html">Home</a></li>
+                        <li><a href="about.html">About School</a></li>
+                        <li><a href="academic-structure.html">Academics</a></li>
+                        <li><a href="Notice.html">Notices</a></li>
+                        <li><a href="Gallery.html">Gallery</a></li>
+                        <li><a href="contact-us.html">Contact</a></li>
+                         <li><a href="sitemap.html">Sitemap</a></li>
+                         <li><a href="alumni.html">Alumni</a></li>
+                         <li><a href="ourfaculty.html">Our Faculty</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Accessibility & Events -->
+                <div class="col-lg-2 col-md-6 col-sm-6 footer-section">
+                     <h4>Accessibility Help</h4>
+                     <ul class="footer-links">
+                         <li><a href="#" id="openAccessibilityPanelLinkFooter">Open Settings</a></li>
+                         <li>
+                            <button type="button" id="translateInfoBtn" class="translate-btn-style" aria-label="Get translation instructions">
+                                <span style="margin-right: 5px; vertical-align: middle;">🌐</span>
+                                    Translate
+                                </button>
+                         </li>
+                     </ul>
+                    <h4>Upcoming Events</h4>
+                    <ul class="footer-links">
+                         <li><a href="Notice.html#event1">Annual Sports Day - <span class="event-date">Dec 15</span></a></li>
+                         <li><a href="Notice.html#event2">Science Fair - <span class="event-date">Jan 20</span></a></li>
+                         <li><a href="Notice.html#event3">Cultural Fest - <span class="event-date">Feb 10</span></a></li>
+                    </ul>
+                </div>
+                
+                 <!-- Weather & Emergency Section -->
+                <div class="col-lg-2 col-md-6 col-sm-6 footer-section"> 
+                    <h4>Weather</h4>
+                    <div class="footer-weather small-weather">
+                        <span class="weather-icon">🌦️</span>
+                        <div class="weather-details">
+                            <span class="weather-location">Coochbehar</span>
+                            <span class="weather-temp">28°C</span>
+                        </div>
+                         <span class="weather-update">Loading...</span>
+                    </div>
+                    <h4 style="margin-top: 15px;">Emergency</h4>
+                    <div class="emergency-contact">
+                        <span>🚨 <a href="tel:+911234567890">Emergency Line</a></span>
+                    </div>
+                </div>
+            </div>
+            <hr style="margin-top:0px; margin-bottom:0px;">
+
+             <!-- Stay Updated Section -->
+               <div class="footer-section stay-updated-section text-center">
+                    <!-- Container for Stay Updated -->
+                   <div class="newsletter-container">
+                       <h4>Stay Updated</h4>
+                       <form action="#" method="post" class="newsletter-signup">
+                           <label for="newsletterEmailFooter" class="sr-only">Email for Newsletter</label>
+                           <input type="email" id="newsletterEmailFooter" name="email" placeholder="Enter your email" required>
+                           <button type="submit">Subscribe</button>
+                       </form>
+                   </div>
+                   <!-- Container for Connect With Us -->
+                   <div class="connect-container">
+                       <h4 style="margin-top: 15px;">Connect With Us</h4>
+                       <div class="social-icons">
+                            <!-- SVG Icons -->
+                            <a href="#" aria-label="Facebook">
+                               <svg xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 320 512"><path fill="currentColor" d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"/></svg>
+                            </a>
+                            <a href="#" aria-label="Twitter">
+                               <svg xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 512 512"><path fill="currentColor" d="M459.37 151.716c.325 4.548 .325 9.097 .325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447 .974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498 .974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.214 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"/></svg>
+                            </a>
+                            <a href="#" aria-label="Instagram">
+                               <svg xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 448 512"><path fill="currentColor" d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
+                            </a>
+                            <a href="#" aria-label="YouTube">
+                               <svg xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 576 512"><path fill="currentColor" d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg>
+                            </a>
+                        </div>
+                   </div>
+               </div>
+             <div class="row footer-bottom">
+                 <!-- Copyright -->
+                 <div class="col-md-4 copyright-text"> 
+                     <span id="currentYear">2024</span> Maharaja Nipendra Narayan High School. All Rights Reserved.
+                     <span id="lastUpdated" class="footer-last-updated" style="display: block; margin-top: 5px;"></span>
+                  </div>
+                 <!-- Visitor Counter & Donate Button -->
+                 <div class="col-md-4 text-center visitor-counter donation-button-container-bottom"> 
+                    <span>Visitor Count: <span id="visitorCount">Loading...</span> | Online: <span id="onlineCount">1</span></span>
+                    <a href="payment.html" class="donation-button" style="margin-left: 33%;"> 
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="1em" height="1em" fill="currentColor" style="margin-right: 8px; vertical-align: middle;"><path d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"/></svg>
+                        Support Our School
+                    </a>
+                 </div>
+                 <!-- Utility Links -->
+                 <div class="col-md-4 utility-links"> 
+                     <a href="privacy-policy.html">Privacy Policy</a> <span class="separator">|</span>
+                      <a href="terms-of-service.html">Terms</a>
+                      <a href="#top" class="back-to-top" aria-label="Back to top">
+                          <span style="font-size: 1.2em;">⬆️</span>
+                      </a>
+                 </div>
+             </div>
+         </div>
+         
+         <!-- Cookie Consent -->
+        <div id="cookieConsent" class="cookie-consent">
+            <p>We use cookies to enhance your experience. By continuing to visit this site, you agree to our use of cookies. <a href="privacy-policy.html#cookies">Learn more</a>.</p>
+            <button id="acceptCookies">Accept</button>
+        </div>
+    </div> 
+</footer>
+<!-- End Footer -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    if (typeof initializeAccessibility === 'function') {
+        initializeAccessibility();
+    }
+});
+</script>
+
+<script src="UserMasterPages/js/jquery.js"></script>
+<script src="UserMasterPages/js/bootstrap.min.js"></script>
+<script src="UserMasterPages/js/accessibility.js"></script>
+<script src="UserMasterPages/js/weather.js"></script>
+</body>
+</html>
